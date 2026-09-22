@@ -1,12 +1,12 @@
 --[========================================================]
--- FILE: maru_evolution_v7_nousigi_ui_v2.lua
--- VERSION: v7-nousigi-ui-v2-tabs
+-- FILE: maru_evolution_v7_nousigi_ui_v4.lua
+-- VERSION: v7-nousigi-ui-v4-square-toggles
 -- UPDATED: 2026-09-16
 -- v6: Added Auto CDK, Auto Soul Guitar, Auto Melee Styles
 -- v7: Merged duplicate toggles, cleaned code
 -- FIXES:
 --   1. [Discord Button] Them button "📋 Copy Discord Link" vao tab Info
---      -> setclipboard copy link https://discord.gg/gk4EM7CVEp
+--      -> setclipboard copy link https://discord.gg/CmqreSVsS
 --
 --   2. [Tween System] Lay tu red magic beta - clean va nhanh
 --      -> _tp: speed = Settings["Tween Speed"] (mac dinh 160)
@@ -1719,9 +1719,9 @@ return function(Library)
     end
 
     local nativeWindow = Library:CreateWindow({
-        Title = "DUCZ HUB",
-        Desc = "By DUCZ",
-        Image = "rbxassetid://112175659522723"
+        Title = "DUCK HUB",
+        Desc = "by DUCZ ",
+        Image = "rbxassetid://127527891887856"
     })
 
     local window = {}
@@ -1775,7 +1775,7 @@ local T1UIColor = {
 	["Border Color"] = Color3.fromRGB(255, 206, 27),
 	["Click Effect Color"] = Color3.fromRGB(230, 230, 230),
 	["Setting Icon Color"] = Color3.fromRGB(230, 230, 230),
-	["Logo Image"] = "rbxassetid://112175659522723",
+	["Logo Image"] = "rbxassetid://127527891887856",
 	["Search Icon Color"] = Color3.fromRGB(240, 240, 230),
 	["Search Icon Highlight Color"] = Color3.fromRGB(255, 206, 27),
 	["GUI Text Color"] = Color3.fromRGB(235, 235, 230),
@@ -2125,7 +2125,7 @@ local libCreateNoti = function(Setting)
 	CloseImage.BackgroundColor3 = Color3.fromRGB(230, 230, 230)
 	CloseImage.BackgroundTransparency = 1.000
 	CloseImage.Size = UDim2.new(1, 0, 1, 0)
-	CloseImage.Image = "rbxassetid://112175659522723"
+	CloseImage.Image = "rbxassetid://127527891887856"
 	CloseImage.ImageRectOffset = Vector2.new(284, 4)
 	CloseImage.ImageRectSize = Vector2.new(24, 24)
 	CloseImage.ImageColor3 = getgenv().UIColor["Search Icon Color"]
@@ -2249,7 +2249,7 @@ function Library:CreateWindow(Setting)
 	maingui.Position = UDim2.new(0.5, 0, 0.5, 0)
 	maingui.Selectable = true
 	maingui.Size = UDim2.new(1, 30, 1, 30)
-	maingui.Image = "rbxassetid:/112175659522723"
+	maingui.Image = "rbxassetid://127527891887856"
 	maingui.ScaleType = Enum.ScaleType.Slice
 	maingui.SliceCenter = Rect.new(15, 15, 175, 175)
 	maingui.SliceScale = 1.300
@@ -2426,7 +2426,7 @@ function Library:CreateWindow(Setting)
 	SearchIcon.BackgroundTransparency = 1
 	SearchIcon.Position = UDim2.new(0.5, 0, 0.5, 0)
 	SearchIcon.Size = UDim2.new(0, 16, 0, 16)
-	SearchIcon.Image = "rbxassetid://112175659522723"
+	SearchIcon.Image = "rbxassetid://127527891887856"
 	SearchIcon.ImageColor3 = Color3.fromRGB(240, 240, 230)
 
     SearchBox.Name = "SearchBox"
@@ -2474,7 +2474,7 @@ function Library:CreateWindow(Setting)
 	Shadow.Position = UDim2.new(0.5, 0, 0.5, 0)
 	Shadow.Size = UDim2.new(1, 40, 1, 40)
 	Shadow.ZIndex = 0
-	Shadow.Image = "rbxassetid://112175659522723"
+	Shadow.Image = "rbxassetid://127527891887856"
 	Shadow.ImageTransparency = 0.35
 	Shadow.ScaleType = Enum.ScaleType.Slice
 	Shadow.SliceCenter = Rect.new(24, 24, 276, 276)
@@ -2790,7 +2790,7 @@ function Library:CreateWindow(Setting)
 		SearchIcon.BackgroundTransparency = 1.000
 		SearchIcon.Position = UDim2.new(0.5, 0, 0.5, 0)
 		SearchIcon.Size = UDim2.new(0, 16, 0, 16)
-		SearchIcon.Image = "rbxassetid://112175659522723"
+		SearchIcon.Image = "rbxassetid://127527891887856"
 		SearchIcon.ImageColor3 = getgenv().UIColor["Search Icon Color"]
 
 		SearchButton.Name = "Search Button"
@@ -2968,7 +2968,7 @@ function Library:CreateWindow(Setting)
 			LineShadow.Position = UDim2.new(0.5, 0, 0.5, 0)
 			LineShadow.Size = UDim2.new(1, 8, 1, 8)
 			LineShadow.ZIndex = 0
-			LineShadow.Image = "rbxassetid://112175659522723"
+			LineShadow.Image = "rbxassetid://127527891887856"
 			LineShadow.ImageTransparency = 0.6
 			LineShadow.ScaleType = Enum.ScaleType.Slice
 			LineShadow.SliceCenter = Rect.new(24, 24, 276, 276)
@@ -3027,7 +3027,7 @@ function Library:CreateWindow(Setting)
 				visibility.Position = UDim2.new(0.5, 0, 0.5, 0)
 				visibility.Size = UDim2.new(1, -4, 1, -4)
 				visibility.ZIndex = 2
-				visibility.Image = "rbxassetid://112175659522723"
+				visibility.Image = "rbxassetid://127527891887856"
 				visibility.ImageRectOffset = Vector2.new(84, 44)
 				visibility.ImageRectSize = Vector2.new(36, 36)
 				visibility.ImageTransparency = 1
@@ -3039,7 +3039,7 @@ function Library:CreateWindow(Setting)
 				visibility_off.Position = UDim2.new(0.5, 0, 0.5, 0)
 				visibility_off.Size = UDim2.new(1, -4, 1, -4)
 				visibility_off.ZIndex = 2
-				visibility_off.Image = "rbxassetid://112175659522723"
+				visibility_off.Image = "rbxassetid://127527891887856"
 				visibility_off.ImageRectOffset = Vector2.new(564, 44)
 				visibility_off.ImageRectSize = Vector2.new(36, 36)
 				visibility_off.ImageTransparency = 0
@@ -3114,17 +3114,27 @@ function Library:CreateWindow(Setting)
 				checkbox.Name = "checkbox"
 				checkbox.Parent = TogFrame1
 				checkbox.AnchorPoint = Vector2.new(1, 0.5)
-				checkbox.BackgroundColor3 = Color3.fromRGB(230, 230, 230)
-				checkbox.BackgroundTransparency = 1.000
+				checkbox.BackgroundColor3 = Color3.fromRGB(42, 42, 42)
+				checkbox.BackgroundTransparency = 0
 				checkbox.Position = UDim2.new(1, -5, 0.5, 3)
-				checkbox.Size = UDim2.new(0, 25, 0, 25)
-				checkbox.Image = "rbxassetid://112175659522723"
-				checkbox.ImageColor3 = getgenv().UIColor["Toggle Border Color"]
+				checkbox.Size = UDim2.new(0, 22, 0, 22)
+				checkbox.Image = ""
+				local checkboxCorner = Instance.new("UICorner")
+				checkboxCorner.CornerRadius = UDim.new(0, 2)
+				checkboxCorner.Parent = checkbox
+				local checkboxStroke = Instance.new("UIStroke")
+				checkboxStroke.Color = Color3.fromRGB(255, 206, 27)
+				checkboxStroke.Thickness = 2
+				checkboxStroke.Parent = checkbox
 				check.Name = "check"
 				check.Parent = checkbox
 				check.AnchorPoint = Vector2.new(0.5, 0.5)
 				check.BackgroundColor3 = Color3.fromRGB(255, 206, 27)
+				check.BorderSizePixel = 0
 				check.Position = UDim2.new(0.5, 0, 0.5, 0)
+				local checkCorner = Instance.new("UICorner")
+				checkCorner.CornerRadius = UDim.new(0, 1)
+				checkCorner.Parent = check
 				local cac = 5
 				if Desc then
 					cac = 0
@@ -3309,7 +3319,7 @@ function Library:CreateWindow(Setting)
              ImageLabel_1.Position = UDim2.new(0.5, 0,0.5, 0)
              ImageLabel_1.Size = UDim2.new(1, 14,1, 14)
              ImageLabel_1.ZIndex = 0
-             ImageLabel_1.Image = "rbxassetid://112175659522723"
+             ImageLabel_1.Image = "rbxassetid://127527891887856"
              ImageLabel_1.ImageTransparency = 0.7
              ImageLabel_1.ScaleType = Enum.ScaleType.Slice
              ImageLabel_1.SliceCenter = Rect.new(24, 24, 276, 276)
@@ -3544,7 +3554,7 @@ function Library:CreateWindow(Setting)
                 ImgDrop.BorderColor3 = Color3.fromRGB(27, 42, 53)
                 ImgDrop.Position = UDim2.new(1, -6, 0.5, 0)
                 ImgDrop.Size = UDim2.new(0, 15, 0, 15)
-                ImgDrop.Image = "rbxassetid://112175659522723"
+                ImgDrop.Image = "rbxassetid://127527891887856"
                 ImgDrop.ImageColor3 = getgenv().UIColor["Dropdown Icon Color"]
                 
                 DropdownButton.Name = "DropdownButton"
@@ -4009,7 +4019,7 @@ function Library:CreateWindow(Setting)
 				ImgDrop.BorderColor3 = Color3.fromRGB(27, 42, 53)
 				ImgDrop.Position = UDim2.new(1, -6, 0.5, 0)
 				ImgDrop.Size = UDim2.new(0, 15, 0, 15)
-				ImgDrop.Image = "rbxassetid://112175659522723"
+				ImgDrop.Image = "rbxassetid://127527891887856"
 				ImgDrop.ImageColor3 = getgenv().UIColor["Dropdown Icon Color"]
 				DropdownButton.Name = "DropdownButton"
 				DropdownButton.Parent = Topdrop
@@ -4167,7 +4177,7 @@ function Library:CreateWindow(Setting)
 							SampleItemCheck.Position = UDim2.new(1, 0, 0.5, 0)
 							SampleItemCheck.Size = UDim2.new(0, 25, 0, 25)
 							SampleItemCheck.ZIndex = 2
-							SampleItemCheck.Image = "rbxassetid://112175659522723"
+							SampleItemCheck.Image = "rbxassetid://127527891887856"
 							SampleItemCheck.ImageColor3 = UIColor["Dropdown Selected Check Color"]
 							SampleItemCheck.ImageRectOffset = Vector2.new(312, 4)
 							SampleItemCheck.ImageRectSize = Vector2.new(24, 24)
@@ -4544,7 +4554,7 @@ function Library:CreateWindow(Setting)
 								SampleItemCheck.Position = UDim2.new(1, 0, 0.5, 0)
 								SampleItemCheck.Size = UDim2.new(0, 25, 0, 25)
 								SampleItemCheck.ZIndex = 2
-								SampleItemCheck.Image = "rbxassetid://112175659522723"
+								SampleItemCheck.Image = "rbxassetid://127527891887856"
 								SampleItemCheck.ImageColor3 = UIColor["Dropdown Selected Check Color"]
 								SampleItemCheck.ImageRectOffset = Vector2.new(312, 4)
 								SampleItemCheck.ImageRectSize = Vector2.new(24, 24)
@@ -5377,14 +5387,14 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/tranduykhanh08428-web
 end
 
 Tabs.Info:AddSection("Information")
-Tabs.Info:AddParagraph({Title = "DUCK Hub", Content = "Nhóm hóng upd và script kaitun!" .. "\nInvite: " .. "https://discord.gg/gk4EM7CVEp"})
+Tabs.Info:AddParagraph({Title = "longhihi Hub", Content = "hub giải quyết vấn đề của bạn" .. "\nInvite: " .. "https://discord.gg/CmqreSVsS"})
 
 -- [NEW] Discord Button - Copy link discord
 Tabs.Info:AddButton({
     Title = "📋 Copy Discord Link",
     Description = "Sao chép link Discord vào clipboard",
     Callback = function()
-        local discordLink = "https://discord.gg/gk4EM7CVEp"
+        local discordLink = "https://discord.gg/CmqreSVsS"
         if setclipboard then
             setclipboard(discordLink)
             game.StarterGui:SetCore("SendNotification", {
@@ -5874,39 +5884,73 @@ end
 -- [END do...end cho 3 khối INFO]
 
 _G.AutoFarm_Bone = _G.AutoFarm_Bone or false
-Tabs.Main:AddDropdown("Main_SelectFarmMode", {
-    Title = "Select Farm",
-    Description = "Chọn chế độ farm (None = đứng yên)",
-    Values = {"None", "Farm Level", "Farm Cake Prince", "Farm Tyrant of Skies", "Farm Bone"},
-    Default = "None",
+
+-- Mỗi chế độ farm dùng một công tắc vuông. Bật chế độ mới sẽ tự tắt chế độ cũ.
+SetFarmToggleMode = function(mode, enabled, optionKey)
+    if enabled then
+        _G.SelectedFarmMode = mode
+        _G.Level = mode == "Farm Level"
+        _G.Auto_Cake_Prince = mode == "Farm Cake Prince"
+        _G.FarmTyrant = mode == "Farm Tyrant of Skies"
+        _G.AutoFarm_Bone = mode == "Farm Bone"
+        _G.ActiveFarm = ({["Farm Level"] = "Level", ["Farm Cake Prince"] = "CakePrince", ["Farm Tyrant of Skies"] = "Tyrant", ["Farm Bone"] = "Bone"})[mode]
+        alreadyTeleported = false
+        teleporting = false
+        for _, key in ipairs({"Main_AutoFarmLevel", "Main_AutoFarmCakePrince", "Main_AutoFarmTyrant", "Main_AutoFarmBone"}) do
+            if key ~= optionKey and Fluent.Options[key] and Fluent.Options[key].Value then
+                Fluent.Options[key]:SetValue(false)
+            end
+        end
+    else
+        if optionKey == "Main_AutoFarmLevel" then _G.Level = false end
+        if optionKey == "Main_AutoFarmCakePrince" then _G.Auto_Cake_Prince = false end
+        if optionKey == "Main_AutoFarmTyrant" then _G.FarmTyrant = false end
+        if optionKey == "Main_AutoFarmBone" then _G.AutoFarm_Bone = false end
+        if _G.SelectedFarmMode == mode then
+            _G.SelectedFarmMode = "None"
+            _G.ActiveFarm = nil
+        end
+    end
+end
+
+Tabs.Main:AddToggle("Main_AutoFarmLevel", {
+    Title = "Auto Farm Level",
+    Description = "Tự nhận quest và farm theo cấp độ tài khoản",
+    Default = false,
     Callback = function(Value)
-        _G.SelectedFarmMode = Value
-        _G.Level            = false
-        _G.Auto_Cake_Prince = false
-        _G.FarmTyrant       = false
-        _G.AutoFarm_Bone    = false
-        _G.ActiveFarm       = nil
-        alreadyTeleported   = false
-        teleporting         = false
-        if Value == "None" then
-            return
-        elseif Value == "Farm Level" then
-            _G.Level      = true
-            _G.ActiveFarm = "Level"
+        SetFarmToggleMode("Farm Level", Value, "Main_AutoFarmLevel")
+        if Value then
             _G.AcceptQuestC = false
             _G.AcceptQuestB = false
-        elseif Value == "Farm Cake Prince" then
-            _G.Auto_Cake_Prince = true
-            _G.ActiveFarm       = "CakePrince"
-        elseif Value == "Farm Tyrant of Skies" then
-            _G.FarmTyrant = true
-            _G.ActiveFarm = "Tyrant"
-        elseif Value == "Farm Bone" then
-            _G.AutoFarm_Bone = true
-            _G.ActiveFarm    = "Bone"
         end
-    end,
-    Multi = false
+    end
+})
+
+Tabs.Main:AddToggle("Main_AutoFarmCakePrince", {
+    Title = "Auto Farm Cake Prince",
+    Description = "Tự động farm Cake Prince",
+    Default = false,
+    Callback = function(Value)
+        SetFarmToggleMode("Farm Cake Prince", Value, "Main_AutoFarmCakePrince")
+    end
+})
+
+Tabs.Main:AddToggle("Main_AutoFarmTyrant", {
+    Title = "Auto Farm Tyrant of Skies",
+    Description = "Tự động farm Tyrant of the Skies",
+    Default = false,
+    Callback = function(Value)
+        SetFarmToggleMode("Farm Tyrant of Skies", Value, "Main_AutoFarmTyrant")
+    end
+})
+
+Tabs.Main:AddToggle("Main_AutoFarmBone", {
+    Title = "Auto Farm Bones",
+    Description = "Tự động farm Bones",
+    Default = false,
+    Callback = function(Value)
+        SetFarmToggleMode("Farm Bone", Value, "Main_AutoFarmBone")
+    end
 })
 
 -- [ADDED - theo yêu cầu boss man: "sửa hệ thống farm lv... và check gui
@@ -5999,7 +6043,7 @@ if not _G.SelectWeapon then
     end)
 end
 
--- [REMOVED] Auto Farm Level toggle - da gop vao Select Farm Mode dropdown
+-- Auto Farm Level toggle đã được đặt phía trên cùng các chế độ farm khác
 
 local function IsInSubmergedIsland()
     local char = plr.Character
@@ -7617,12 +7661,7 @@ Tabs.Main:AddSection("Farming Bone")
 -- "Bone Count" -> xoa ban cu o day de khong bi duplicate.
 -- Toan bo toggle + logic farm Bone phia duoi GIU NGUYEN.
 
-do
-    -- [REMOVED - theo yêu cầu boss man] Toggle "Auto Farm Bone" đã xoá —
-    -- Dropdown "Select Farm" (Main_SelectFarmMode) đã có lựa chọn
-    -- "Farm Bone" tự set _G.AutoFarm_Bone = true, 2 công tắc cùng 1 tính
-    -- năng là thừa. Logic farm Bone thật (spawn loop bên dưới) GIỮ NGUYÊN.
-end
+-- Công tắc Auto Farm Bones đã được đặt trong mục Farming phía trên.
 
 spawn(function()
     local player = game.Players.LocalPlayer
@@ -17154,7 +17193,7 @@ do
     Title =  "Rain Fruits (Client)",
     Description =  "Mưa trái cây (chỉ mình thấy)",
     Callback =  function()
-  for i, v in pairs(game:GetObjects("rbxassetid://112175659522723")[1]:GetChildren()) do
+  for i, v in pairs(game:GetObjects("rbxassetid://127527891887856")[1]:GetChildren()) do
     v.Parent = game.Workspace.Map
     v:MoveTo(plr.Character.PrimaryPart.Position + Vector3.new(math.random(-50, 50), 100, math.random(-50, 50)))
     if v.Fruit:FindFirstChild("AnimationController") then
@@ -18146,8 +18185,9 @@ end
 Window:SelectTab(1)
 
 Fluent:Notify({
-  Title = "DUCK HUB LOAD 100%",
-  Content = "DUCK HUB VERSION 2.00.",
-  Image = "rbxassetid://112175659522723",
+  Title = "DUCK HUB SUCCESS",
+  Content = "VERSION 2.01",
+  Image = "rbxassetid://127527891887856",
   Duration = 3
 })
+
