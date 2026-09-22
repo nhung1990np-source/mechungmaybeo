@@ -6,7 +6,7 @@
 -- v7: Merged duplicate toggles, cleaned code
 -- FIXES:
 --   1. [Discord Button] Them button "📋 Copy Discord Link" vao tab Info
---      -> setclipboard copy link https://discord.gg/CmqreSVsS
+--      -> setclipboard copy link https://discord.gg/https://discord.gg/faXyeKXv7C
 --
 --   2. [Tween System] Lay tu red magic beta - clean va nhanh
 --      -> _tp: speed = Settings["Tween Speed"] (mac dinh 160)
@@ -1721,7 +1721,7 @@ return function(Library)
     local nativeWindow = Library:CreateWindow({
         Title = "DUCK HUB",
         Desc = "by DUCZ ",
-        Image = "rbxassetid://127527891887856"
+        Image = "rbxassetid://110438945732939"
     })
 
     local window = {}
@@ -1775,7 +1775,7 @@ local T1UIColor = {
 	["Border Color"] = Color3.fromRGB(255, 206, 27),
 	["Click Effect Color"] = Color3.fromRGB(230, 230, 230),
 	["Setting Icon Color"] = Color3.fromRGB(230, 230, 230),
-	["Logo Image"] = "rbxassetid://127527891887856",
+	["Logo Image"] = "rbxassetid://110438945732939",
 	["Search Icon Color"] = Color3.fromRGB(240, 240, 230),
 	["Search Icon Highlight Color"] = Color3.fromRGB(255, 206, 27),
 	["GUI Text Color"] = Color3.fromRGB(235, 235, 230),
@@ -2125,7 +2125,7 @@ local libCreateNoti = function(Setting)
 	CloseImage.BackgroundColor3 = Color3.fromRGB(230, 230, 230)
 	CloseImage.BackgroundTransparency = 1.000
 	CloseImage.Size = UDim2.new(1, 0, 1, 0)
-	CloseImage.Image = "rbxassetid://127527891887856"
+	CloseImage.Image = "rbxassetid://110438945732939"
 	CloseImage.ImageRectOffset = Vector2.new(284, 4)
 	CloseImage.ImageRectSize = Vector2.new(24, 24)
 	CloseImage.ImageColor3 = getgenv().UIColor["Search Icon Color"]
@@ -2249,7 +2249,7 @@ function Library:CreateWindow(Setting)
 	maingui.Position = UDim2.new(0.5, 0, 0.5, 0)
 	maingui.Selectable = true
 	maingui.Size = UDim2.new(1, 30, 1, 30)
-	maingui.Image = "rbxassetid://127527891887856"
+	maingui.Image = "rbxassetid://110438945732939"
 	maingui.ScaleType = Enum.ScaleType.Slice
 	maingui.SliceCenter = Rect.new(15, 15, 175, 175)
 	maingui.SliceScale = 1.300
@@ -2426,7 +2426,7 @@ function Library:CreateWindow(Setting)
 	SearchIcon.BackgroundTransparency = 1
 	SearchIcon.Position = UDim2.new(0.5, 0, 0.5, 0)
 	SearchIcon.Size = UDim2.new(0, 16, 0, 16)
-	SearchIcon.Image = "rbxassetid://127527891887856"
+	SearchIcon.Image = "rbxassetid://110438945732939"
 	SearchIcon.ImageColor3 = Color3.fromRGB(240, 240, 230)
 
     SearchBox.Name = "SearchBox"
@@ -2474,7 +2474,7 @@ function Library:CreateWindow(Setting)
 	Shadow.Position = UDim2.new(0.5, 0, 0.5, 0)
 	Shadow.Size = UDim2.new(1, 40, 1, 40)
 	Shadow.ZIndex = 0
-	Shadow.Image = "rbxassetid://127527891887856"
+	Shadow.Image = "rbxassetid://110438945732939"
 	Shadow.ImageTransparency = 0.35
 	Shadow.ScaleType = Enum.ScaleType.Slice
 	Shadow.SliceCenter = Rect.new(24, 24, 276, 276)
@@ -2790,7 +2790,7 @@ function Library:CreateWindow(Setting)
 		SearchIcon.BackgroundTransparency = 1.000
 		SearchIcon.Position = UDim2.new(0.5, 0, 0.5, 0)
 		SearchIcon.Size = UDim2.new(0, 16, 0, 16)
-		SearchIcon.Image = "rbxassetid://127527891887856"
+		SearchIcon.Image = "rbxassetid://110438945732939"
 		SearchIcon.ImageColor3 = getgenv().UIColor["Search Icon Color"]
 
 		SearchButton.Name = "Search Button"
@@ -2968,7 +2968,7 @@ function Library:CreateWindow(Setting)
 			LineShadow.Position = UDim2.new(0.5, 0, 0.5, 0)
 			LineShadow.Size = UDim2.new(1, 8, 1, 8)
 			LineShadow.ZIndex = 0
-			LineShadow.Image = "rbxassetid://127527891887856"
+			LineShadow.Image = "rbxassetid://110438945732939"
 			LineShadow.ImageTransparency = 0.6
 			LineShadow.ScaleType = Enum.ScaleType.Slice
 			LineShadow.SliceCenter = Rect.new(24, 24, 276, 276)
@@ -3027,7 +3027,7 @@ function Library:CreateWindow(Setting)
 				visibility.Position = UDim2.new(0.5, 0, 0.5, 0)
 				visibility.Size = UDim2.new(1, -4, 1, -4)
 				visibility.ZIndex = 2
-				visibility.Image = "rbxassetid://127527891887856"
+				visibility.Image = "rbxassetid://110438945732939"
 				visibility.ImageRectOffset = Vector2.new(84, 44)
 				visibility.ImageRectSize = Vector2.new(36, 36)
 				visibility.ImageTransparency = 1
@@ -3039,7 +3039,7 @@ function Library:CreateWindow(Setting)
 				visibility_off.Position = UDim2.new(0.5, 0, 0.5, 0)
 				visibility_off.Size = UDim2.new(1, -4, 1, -4)
 				visibility_off.ZIndex = 2
-				visibility_off.Image = "rbxassetid://127527891887856"
+				visibility_off.Image = "rbxassetid://110438945732939"
 				visibility_off.ImageRectOffset = Vector2.new(564, 44)
 				visibility_off.ImageRectSize = Vector2.new(36, 36)
 				visibility_off.ImageTransparency = 0
@@ -3319,7 +3319,7 @@ function Library:CreateWindow(Setting)
              ImageLabel_1.Position = UDim2.new(0.5, 0,0.5, 0)
              ImageLabel_1.Size = UDim2.new(1, 14,1, 14)
              ImageLabel_1.ZIndex = 0
-             ImageLabel_1.Image = "rbxassetid://127527891887856"
+             ImageLabel_1.Image = "rbxassetid://110438945732939"
              ImageLabel_1.ImageTransparency = 0.7
              ImageLabel_1.ScaleType = Enum.ScaleType.Slice
              ImageLabel_1.SliceCenter = Rect.new(24, 24, 276, 276)
@@ -3554,7 +3554,7 @@ function Library:CreateWindow(Setting)
                 ImgDrop.BorderColor3 = Color3.fromRGB(27, 42, 53)
                 ImgDrop.Position = UDim2.new(1, -6, 0.5, 0)
                 ImgDrop.Size = UDim2.new(0, 15, 0, 15)
-                ImgDrop.Image = "rbxassetid://127527891887856"
+                ImgDrop.Image = "rbxassetid://110438945732939"
                 ImgDrop.ImageColor3 = getgenv().UIColor["Dropdown Icon Color"]
                 
                 DropdownButton.Name = "DropdownButton"
@@ -4019,7 +4019,7 @@ function Library:CreateWindow(Setting)
 				ImgDrop.BorderColor3 = Color3.fromRGB(27, 42, 53)
 				ImgDrop.Position = UDim2.new(1, -6, 0.5, 0)
 				ImgDrop.Size = UDim2.new(0, 15, 0, 15)
-				ImgDrop.Image = "rbxassetid://127527891887856"
+				ImgDrop.Image = "rbxassetid://110438945732939"
 				ImgDrop.ImageColor3 = getgenv().UIColor["Dropdown Icon Color"]
 				DropdownButton.Name = "DropdownButton"
 				DropdownButton.Parent = Topdrop
@@ -4177,7 +4177,7 @@ function Library:CreateWindow(Setting)
 							SampleItemCheck.Position = UDim2.new(1, 0, 0.5, 0)
 							SampleItemCheck.Size = UDim2.new(0, 25, 0, 25)
 							SampleItemCheck.ZIndex = 2
-							SampleItemCheck.Image = "rbxassetid://127527891887856"
+							SampleItemCheck.Image = "rbxassetid://110438945732939"
 							SampleItemCheck.ImageColor3 = UIColor["Dropdown Selected Check Color"]
 							SampleItemCheck.ImageRectOffset = Vector2.new(312, 4)
 							SampleItemCheck.ImageRectSize = Vector2.new(24, 24)
@@ -4554,7 +4554,7 @@ function Library:CreateWindow(Setting)
 								SampleItemCheck.Position = UDim2.new(1, 0, 0.5, 0)
 								SampleItemCheck.Size = UDim2.new(0, 25, 0, 25)
 								SampleItemCheck.ZIndex = 2
-								SampleItemCheck.Image = "rbxassetid://127527891887856"
+								SampleItemCheck.Image = "rbxassetid://110438945732939"
 								SampleItemCheck.ImageColor3 = UIColor["Dropdown Selected Check Color"]
 								SampleItemCheck.ImageRectOffset = Vector2.new(312, 4)
 								SampleItemCheck.ImageRectSize = Vector2.new(24, 24)
@@ -5387,25 +5387,25 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/tranduykhanh08428-web
 end
 
 Tabs.Info:AddSection("Information")
-Tabs.Info:AddParagraph({Title = "longhihi Hub", Content = "hub giải quyết vấn đề của bạn" .. "\nInvite: " .. "https://discord.gg/CmqreSVsS"})
+Tabs.Info:AddParagraph({Title = "DUCK HUB", Content = "Hongs UPD and KAITUN NEW" .. "\nInvite: " .. "https://discord.gg/faXyeKXv7C"})
 
 -- [NEW] Discord Button - Copy link discord
 Tabs.Info:AddButton({
     Title = "📋 Copy Discord Link",
     Description = "Sao chép link Discord vào clipboard",
     Callback = function()
-        local discordLink = "https://discord.gg/CmqreSVsS"
+        local discordLink = "https://discord.gg/faXyeKXv7C"
         if setclipboard then
             setclipboard(discordLink)
             game.StarterGui:SetCore("SendNotification", {
-                Title = "longhihi Hub",
+                Title = "DUCK Hub",
                 Text = "Đã copy link Discord!",
                 Duration = 3
             })
         elseif toclipboard then
             toclipboard(discordLink)
             game.StarterGui:SetCore("SendNotification", {
-                Title = "longhihi Hub",
+                Title = "DUCK HUB Hub",
                 Text = "Đã copy link Discord!",
                 Duration = 3
             })
@@ -17193,7 +17193,7 @@ do
     Title =  "Rain Fruits (Client)",
     Description =  "Mưa trái cây (chỉ mình thấy)",
     Callback =  function()
-  for i, v in pairs(game:GetObjects("rbxassetid://127527891887856")[1]:GetChildren()) do
+  for i, v in pairs(game:GetObjects("rbxassetid://110438945732939")[1]:GetChildren()) do
     v.Parent = game.Workspace.Map
     v:MoveTo(plr.Character.PrimaryPart.Position + Vector3.new(math.random(-50, 50), 100, math.random(-50, 50)))
     if v.Fruit:FindFirstChild("AnimationController") then
@@ -18187,7 +18187,7 @@ Window:SelectTab(1)
 Fluent:Notify({
   Title = "DUCK HUB SUCCESS",
   Content = "VERSION 2.01",
-  Image = "rbxassetid://127527891887856",
+  Image = "rbxassetid://110438945732939",
   Duration = 3
 })
 
